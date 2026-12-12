@@ -7,7 +7,10 @@ authors = [
     { name = "Aman Singh", email = "singhaman1232002@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "torch>=2.15.0",
+    "transformers>=5.27.1",
+]
 
 [project.scripts]
 nlp-project-practice = "nlp_project_practice:main"
