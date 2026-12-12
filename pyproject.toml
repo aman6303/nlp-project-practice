@@ -1,0 +1,17 @@
+[project]
+name = "nlp-project-practice"
+version = "0.1.0"
+description = "In this project we are building a nlp based project with three different interfaces"
+readme = "README.md"
+authors = [
+    { name = "Aman Singh", email = "singhaman1232002@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+nlp-project-practice = "nlp_project_practice:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
