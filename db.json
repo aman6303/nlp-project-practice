@@ -14,5 +14,21 @@
     "user1@gmail.com": [
         "user1",
         "user1"
+    ],
+    "test1@gmail.com": [
+        "test1",
+        "1234"
+    ],
+    "cli1@gmail.com": [
+        "cli1",
+        "1234"
+    ],
+    "gui1@gmail.com": [
+        "gui1",
+        "1234"
+    ],
+    "web1@gmail.com": [
+        "web1",
+        "1234"
     ]
 }
