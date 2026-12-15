@@ -1,1 +1,18 @@
-{"aman@gmail.com": ["aman", "1234"], "kunal@gmail.com": ["kunal", "1111"]}
+{
+    "aman@gmail.com": [
+        "aman",
+        "1234"
+    ],
+    "kunal@gmail.com": [
+        "kunal",
+        "1111"
+    ],
+    "rahul@gmail.com": [
+        "rahul",
+        "1234"
+    ],
+    "user1@gmail.com": [
+        "user1",
+        "user1"
+    ]
+}

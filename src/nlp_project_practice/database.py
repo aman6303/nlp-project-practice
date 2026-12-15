@@ -18,7 +18,7 @@ class DatabaseOperations:
         else:
             database[email] = [name, password]
             with open(self.db_path, "w") as wf:
-                json.dump(database, wf)
+                json.dump(database, wf, indent=4)
             return True
 
 

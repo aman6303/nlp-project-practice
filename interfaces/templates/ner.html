@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NER</title>
+</head>
+<body>
+    <h3>NER (Name Entity Recognition)</h3>
+
+    <form action="/perform_ner" method="post">
+        <textarea name="text" rows="5" cols="50" placeholder="Enter text..." required></textarea><br><br> 
+        <button type="submit">Submit</button><br><br><br>
+    </form>
+    <a href="/user_profile">go back</a>
+
+    {% if result %}
+        <p>{{ result }}</p>
+    {% endif %}
+</body>
+</html>

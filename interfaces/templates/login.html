@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+</head>
+<body>
+
+    <h1>NLP Project Practice</h1>
+    <h3>Login Here</h3>
+
+    <!-- Jinja block: conditionally displays success or error messages passed from app.py -->
+    {% if message %}
+        <p>{{ message }}</p>
+    {% endif %}
+
+    <!-- Submits credentials via POST to the /perform_login route -->
+    <form action="/perform_login" method="post">
+        <label>Email</label><br><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Password</label><br><br>
+        <input type="password" name="password" required><br><br>
+
+        <input type="submit" value="Login">
+    </form>
+
+    <!-- Link to navigate to the registration route -->
+    <p>Not a member? <a href="/register">Register Here</a></p>
+
+</body>
+</html>
